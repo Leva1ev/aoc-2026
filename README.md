@@ -1,1 +1,1 @@
-aoc 2026 solutions, uncommented and bad variable names, was going for speed
+aoc 2026 solutions, done in c++ as preparation for BAO and BIO
